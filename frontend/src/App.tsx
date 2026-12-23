@@ -2,7 +2,10 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-const API = (import.meta.env.VITE_API_URL).replace(/\/+$/, '')
+const API = (
+  import.meta.env.VITE_API_URL ||
+  'https://twiggy-genie-production-1e8864ab.up.railway.app'
+).replace(/\/+$/, '')
 let token = sessionStorage.getItem('t') ?? ''
 const headers = () => ({ 'Content-Type': 'application/json', Authorization: `Bearer ${token}` })
 class ApiError extends Error { constructor(message: string, readonly status: number) { super(message) } }
