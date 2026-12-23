@@ -1,0 +1,25 @@
+
+.env
+.env.*
+!.env.example
+
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/node_modules/
+**/dist/
+**/build/
+**/*.pyc
+
+.pytest_cache/
+*.log
+.vscode/
+.idea/``
+.DS_Store
+Thumbs.db
+
+# Local databases - back up before excluding
+backend/twiggy.db
+*.sqlite
+*.sqlite3

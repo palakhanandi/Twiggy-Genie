@@ -1,0 +1,8 @@
+mcp<2
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+pyjwt
+pytest
+httpx
