@@ -1,1 +1,9 @@
-{"build":{"builder":"DOCKERFILE"},"deploy":{"healthcheckPath":"/health","numReplicas":1}}
+{
+  "build": {
+    "builder": "DOCKERFILE"
+  },
+  "deploy": {
+    "healthcheckPath": "/health",
+    "numReplicas": 1
+  }
+}
