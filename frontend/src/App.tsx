@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-const API = (import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '')
+const API = (import.meta.env.VITE_API_URL).replace(/\/+$/, '')
 let token = sessionStorage.getItem('t') ?? ''
 const headers = () => ({ 'Content-Type': 'application/json', Authorization: `Bearer ${token}` })
 class ApiError extends Error { constructor(message: string, readonly status: number) { super(message) } }
